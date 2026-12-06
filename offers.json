@@ -19,5 +19,13 @@
     "description": "Վարկ՝ շահավետ պայմաններով",
     "image": "images/offer-loan.jpg",
     "link": "loans.html", "active": true
-  }
+  },
+  {
+    "id": 4,
+    "title": "Ամանորյա հատուկ առաջարկ",
+    "description": "Բանկային քարտերի սպասարկման հատուկ պայմաններ",
+    "image": "images/offer-card.jpg",
+    "link": "cards.html",
+    "active": true
+}
 ]
