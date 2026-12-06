@@ -1,40 +1,42 @@
 [
-  {
-    "id": 1,
-    "title": "Անվճար բանկային քարտ",
-    "description": "Առաջին  2 տարվա անվճար սպասարկում",
-    "image": "images/offer-card.jpg",
-    "link": "cards.html", "active": true
-  },
-  {
-    "id": 2,
-    "title": "Հատուկ ավանդ",
-    "description": "Տարեկան 15% եկամտաբերություն",
-    "image": "images/offer-deposit.jpg",
-    "link": "deposits.html", "active": true
-  },
-  {
-    "id": 3,
-    "title": "Հատուկ վարկային առաջարկ",
-    "description": "Վարկ՝ շահավետ պայմաններով",
-    "image": "images/offer-loan.jpg",
-    "link": "loans.html", "active": true
-  },
-  {
-    "id": 4,
-    "title": "Ամանորյա հատուկ առաջարկ",
-    "description": "Բանկային քարտերի սպասարկման հատուկ պայմաններ",
-    "image": "images/offer-card.jpg",
-    "link": "cards.html",
-    "active": true
-},
-  
-{
-    "id": 5,
-    "title": "Քեշբեք մինչև 10%",
-    "description": "Կատարեք անկանխիկ գնումներ և ստացեք մինչև 10% քեշբեք։",
-    "image": "images/offer-card.jpg",
-    "link": "cards.html",
-    "active": true
-}
+    {
+        "id": 1,
+        "title": "Անվճար բանկային քարտ",
+        "description": "Առաջին 2 տարվա անվճար սպասարկում",
+        "image": "images/offer-card.jpg",
+        "link": "cards.html",
+        "active": true
+    },
+    {
+        "id": 2,
+        "title": "Հատուկ ավանդ",
+        "description": "Տարեկան 15% եկամտաբերություն",
+        "image": "images/offer-deposit.jpg",
+        "link": "deposits.html",
+        "active": true
+    },
+    {
+        "id": 3,
+        "title": "Հատուկ վարկային առաջարկ",
+        "description": "Վարկ՝ շահավետ պայմաններով",
+        "image": "images/offer-loan.jpg",
+        "link": "loans.html",
+        "active": true
+    },
+    {
+        "id": 4,
+        "title": "Ամանորյա հատուկ առաջարկ",
+        "description": "Բանկային քարտերի սպասարկման հատուկ պայմաններ",
+        "image": "images/offer-card.jpg",
+        "link": "cards.html",
+        "active": true
+    },
+    {
+        "id": 5,
+        "title": "Քեշբեք մինչև 10%",
+        "description": "Կատարեք անկանխիկ գնումներ և ստացեք մինչև 10% քեշբեք։",
+        "image": "images/offer-card.jpg",
+        "link": "cards.html",
+        "active": true
+    }
 ]
