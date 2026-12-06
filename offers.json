@@ -32,7 +32,7 @@
 {
     "id": 5,
     "title": "Քեշբեք մինչև 10%",
-    "description": "Կատարեք անկանխիկ գնումներ և ստացեք մինչև 5% քեշբեք։",
+    "description": "Կատարեք անկանխիկ գնումներ և ստացեք մինչև 10% քեշբեք։",
     "image": "images/offer-card.jpg",
     "link": "cards.html",
     "active": true
