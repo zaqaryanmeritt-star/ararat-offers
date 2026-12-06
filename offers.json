@@ -1,0 +1,23 @@
+[
+  {
+    "id": 1,
+    "title": "Անվճար բանկային քարտ",
+    "description": "Առաջին տարվա անվճար սպասարկում",
+    "image": "images/offer-card.jpg",
+    "link": "cards.html", "active": true
+  },
+  {
+    "id": 2,
+    "title": "Հատուկ ավանդ",
+    "description": "Տարեկան 10.5% եկամտաբերություն",
+    "image": "images/offer-deposit.jpg",
+    "link": "deposits.html", "active": true
+  },
+  {
+    "id": 3,
+    "title": "Հատուկ վարկային առաջարկ",
+    "description": "Վարկ՝ շահավետ պայմաններով",
+    "image": "images/offer-loan.jpg",
+    "link": "loans.html", "active": true
+  }
+]
